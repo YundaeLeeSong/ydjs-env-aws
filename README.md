@@ -144,3 +144,30 @@ real credentials remain in a single gitignored `.env` file (`cp .env.example .en
 - Never bake `.env` or `.env.production` into Docker images; inject variables
   at container runtime via Docker Compose `--env-file` or a secret manager
   such as AWS Secrets Manager.
+
+## Cloud Provider Profile
+
+Peer environments -- **AWS** | [Azure][env-azure] | [GCP][env-gcp] | [OCI][env-oci]
+
+- **Key Products** -- EC2, S3, VPC, IAM, Lambda, RDS, DynamoDB, EKS, Bedrock.
+- **Strengths and Best Fit** -- 200+ managed services, the largest tooling and
+  partner ecosystem, and a mature multi-AZ/edge footprint (40 Geographic
+  Regions, 127 Availability Zones, 700+ CloudFront PoPs). Best fit for
+  general-purpose cloud architectures, multi-team enterprises, and specialized
+  managed services.
+- **Key Trade-Offs** -- High internet egress fees (starting near `$0.09/GB`
+  after 100 GB free) and fewer total geographic regions than Azure or GCP
+  (though every launched AWS Region provides 3+ Availability Zones).
+
+### Quarterly Benchmark Log
+
+| Quarter | Share | YoY Growth (Scope) | Footprint | Pricing Note | Notable Shift |
+| --- | --- | --- | --- | --- | --- |
+| Q3 2026 | 26% | +39.3% (`$46.0B` AWS) | 40 Regions, 127 AZs | `~$0.09/GB` egress, `$0.023` S3 | 6th straight speedup |
+
+Sources -- Synergy Research Group (global share) and official AWS earnings and
+global infrastructure documentation.
+
+[env-azure]: https://github.com/YundaeLeeSong/ydjs-env-azure#cloud-provider-profile
+[env-gcp]: https://github.com/YundaeLeeSong/ydjs-env-gcp#cloud-provider-profile
+[env-oci]: https://github.com/YundaeLeeSong/ydjs-env-oci#cloud-provider-profile
